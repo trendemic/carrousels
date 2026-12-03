@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Kompot;src:url(kompotsans-webfont.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Mulish;src:url(mulish-regular-webfont.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Mulish;src:url(mulish-bold-webfont.woff2) format('woff2');font-weight:700}
+:root{--violet:#5353bc;--orange:#ff6a00;--yellow:#f7cf0b;--cyan:#55dbde;--ink:#222226;--paper:#fbf9f5;--muted:#6b6b72;--night:#16161c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;font-family:Mulish,sans-serif}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden}
+.kicker{font-family:Mulish;font-weight:700;font-size:30px;letter-spacing:9px;text-transform:uppercase}
+em{font-style:normal}
+b{font-weight:700}
+b.nl{display:block}
+.nw{white-space:nowrap}
+p{text-wrap:pretty}
+p.bal{text-wrap:balance}
+.src{position:absolute;left:96px;right:96px;bottom:150px;font-size:22px;line-height:1.4;color:var(--muted)}
+/* couverture */
+.cover{background:#000}
+.cover img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(51,51,51,.45) 0%,rgba(51,51,51,.35) 30%,rgba(51,51,51,.75) 55%,rgba(51,51,51,.97) 100%)}
+.cover .pill{position:absolute;top:64px;right:72px;background:#fff;border-radius:60px;padding:22px 34px}
+.cover .pill img{display:block;width:330px}
+.cover .logo{position:absolute;top:70px;right:80px;width:330px}
+.cover .txt{position:absolute;left:84px;right:84px;bottom:150px;color:#fff}
+.cover .kicker{color:var(--yellow);margin-bottom:34px}
+.cover h1{font-family:Kompot;font-weight:400;font-size:104px;line-height:1.02;letter-spacing:1px}
+.cover h1 span{color:var(--yellow)}
+.dots{position:absolute;bottom:70px;left:0;right:0;display:flex;justify-content:center;gap:14px}
+.dots i{width:13px;height:13px;border-radius:50%;background:rgba(255,255,255,.4)}
+.dots i.on{background:#fff}
+/* pages blanches */
+.white{background:var(--paper);color:var(--ink)}
+.white .top{position:absolute;top:96px;left:96px;right:96px;padding-bottom:34px;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:center}
+.white .top img{height:44px}
+.white .body{position:absolute;left:96px;right:96px;top:50%;transform:translateY(-50%)}
+.white p{font-size:52px;line-height:1.28;margin-bottom:46px}
+.white p.big{font-size:66px;line-height:1.2}
+.white .swipe{position:absolute;right:96px;bottom:84px;font-weight:700;font-size:26px;letter-spacing:6px}
+.white .stat{font-family:Kompot;font-size:150px;line-height:1;color:var(--violet);display:block;margin-bottom:18px}
+.white.photo{background:#000;color:#fff}
+.white.photo img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.white.photo .shade{position:absolute;inset:0;background:rgba(30,30,30,.74)}
+.white.photo .top{border-bottom-color:#fff}
+.white.photo .stat{color:var(--yellow)}
+.white.photo .src{color:rgba(255,255,255,.78)}
+/* pages photo + bandeau sombre */
+.split{background:var(--night);color:#fff}
+.split img.ph{position:absolute;top:0;left:0;width:1080px;height:760px;object-fit:cover}
+.split .band{position:absolute;top:760px;left:0;right:0;bottom:0;padding:84px 96px}
+.split .kicker{color:var(--cyan);margin-bottom:42px}
+.split p{font-size:62px;line-height:1.22}
+.split p em{color:var(--yellow);font-weight:700;display:block}
+/* pages pleines couleur */
+.solid{background:var(--violet);color:#fff}
+.solid .wrap{position:absolute;left:96px;right:96px;top:50%;transform:translateY(-50%)}
+.solid .kicker{color:var(--yellow);margin-bottom:46px}
+.solid p{font-size:72px;line-height:1.18}
+.solid p em{color:var(--yellow);font-weight:700;display:block}
+.solid p em.in{display:inline}
+.solid .logo{position:absolute;top:96px;left:96px;width:300px}
+.solid.dark{background:var(--night)}
+.solid .btn{display:inline-block;margin-top:70px;background:#fff;color:var(--ink);font-weight:700;font-size:30px;letter-spacing:6px;padding:28px 56px;border-radius:14px;box-shadow:8px 8px 0 var(--orange)}
+.center{text-align:center}
+/* page finale */
+.end{background:var(--paper);color:var(--ink)}
+.end .logo{position:absolute;top:96px;left:96px;width:360px}
+.end .wrap{position:absolute;left:96px;right:96px;top:300px}
+.end h2{font-family:Kompot;font-weight:400;font-size:108px;line-height:1.02;margin:34px 0 46px}
+.end h2 span{color:var(--violet)}
+.end p{font-size:44px;line-height:1.3;margin-bottom:60px}
+.end .cta{display:block;background:var(--ink);color:#fff;border-radius:22px;padding:40px 48px;font-weight:700;font-size:36px;letter-spacing:2px;box-shadow:10px 10px 0 var(--orange);margin-bottom:24px}
+.end .url{font-size:28px;letter-spacing:4px;font-weight:700;color:var(--muted);margin-bottom:60px}
+.end .box{border:4px solid var(--ink);border-radius:22px;padding:34px 44px;font-size:40px;line-height:1.3;box-shadow:10px 10px 0 var(--yellow)}
+</style>
+
+</head>
+<body>
+<section class="page cover">
+<img class="bg" src="photos/cover.png" alt="">
+<div class="shade"></div>
+<div class="pill"><img src="logo-benjamin-chaminade.svg" alt="Benjamin Chaminade"></div>
+<div class="txt"><div class="kicker">Management régénératif</div>
+<h1>Montrer son travail plus que le faire.<br><span>Qui le récompense&nbsp;?</span></h1></div>
+<div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<section class="page white"><div class="top"><span class="kicker">La tendance</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p>Après le «&nbsp;loud labouring&nbsp;» des vidéos WorkTok, voici le «&nbsp;loud working&nbsp;»&nbsp;: rendre chaque tâche visible, des réussites postées sur LinkedIn aux messages dans le fil d'équipe. <b class="nl">Le contraire du quiet quitting.</b></p><p>Je regarde surtout le manager qui, sans le vouloir, en fait la règle du jeu.</p></div><div class="src">RTÉ Brainstorm, 23 mars 2026&nbsp;; Tide, Loud working, 9 novembre 2026</div><div class="swipe">LA SUITE →</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Le temps</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">2,8 heures</span>par semaine passées par les salariés britanniques à rendre leur travail visible, soit 131 heures par an. <b class="nl">Plus de 17 jours de travail.</b></p></div><div class="src">Tide et Censuswide, octobre 2026 (donnée britannique, enquête d'entreprise)</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Le gain</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">77&nbsp;%</span>de ceux qui rendent leur travail visible disent en avoir tiré au moins un bénéfice de carrière ou d'activité en un an. <b class="nl">22&nbsp;% y gagnent une augmentation, 22&nbsp;% une promotion.</b></p></div><div class="src">Tide et Censuswide, octobre 2026 (donnée britannique, enquête d'entreprise)</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Le prix</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">27&nbsp;%</span>des salariés britanniques ont déjà envisagé de quitter un emploi à cause d'une culture du «&nbsp;loud working&nbsp;». 10&nbsp;% l'ont fait. <b class="nl">Le bruit des uns fait fuir les autres.</b></p></div><div class="src">Tide et Censuswide, octobre 2026 (donnée britannique, enquête d'entreprise)</div></section>
+
+<section class="page solid"><div class="wrap"><div class="kicker">Mon avis</div><p>Le loud working répond à un regard. Une équipe fait du bruit quand son manager juge au volume. <em>Ce que vous regardez prend toute la place.</em></p></div></section>
+
+<section class="page white"><div class="top"><span class="kicker">En France</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">87&nbsp;%</span>des salariés soutenus par leur manager sont en bonne santé mentale, contre 51&nbsp;% de ceux qui ne reçoivent aucun soutien. <b class="nl">Le soutien pèse plus que la vitrine.</b></p></div><div class="src">Ifop pour Moka.Care, BCG et GHU Paris, Grande enquête sur la santé mentale au travail, mars 2026 (enquête de cabinet)</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">La voix</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">46&nbsp;%</span>des salariés européens peuvent influencer, toujours ou la plupart du temps, les décisions importantes pour leur travail. En France&nbsp;: 44&nbsp;%. <b class="nl">Moins de voix, plus de bruit&nbsp;?</b></p></div><div class="src">Eurofound, European Working Conditions Survey 2024, rapport de synthèse, 2026</div></section>
+
+<section class="page split"><img class="ph" src="photos/groupe.png" alt=""><div class="band"><div class="kicker">La vraie question</div><p>Dans votre équipe, qui fait du bon travail loin des regards&nbsp;? <em>Cette personne mérite votre attention en premier.</em></p></div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Et chez vous&nbsp;?</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p>Le management régénératif se joue dans des gestes quotidiens qui rendent l'équipe plus capable au lieu de l'épuiser. <b class="nl">Trois gestes pour cette semaine.</b></p><p>Demander ce qu'un travail a changé, remercier une contribution que personne n'a vue et supprimer un point d'avancement inutile. <b class="nl">Chez vous, qu'est-ce qui se voit le plus&nbsp;: le bruit ou l'impact&nbsp;?</b></p></div></section>
+
+<section class="page solid dark center"><div class="wrap"><div class="kicker">@benjaminchaminade</div>
+<p>Suivez-moi pour d’autres idées sur <em class="in">le management</em> et <em class="in">l’avenir du travail.</em></p>
+<span class="btn">LA SUITE →</span></div></section>
+
+<section class="page end"><img class="logo" src="logo-benjamin-chaminade.svg" alt="Benjamin Chaminade">
+<div class="wrap"><div class="kicker">Pour vos dirigeants et managers</div>
+<h2>Rendre de l'énergie <span>à vos équipes.</span></h2>
+<p>Ma conférence «&nbsp;Du management extractif au management régénératif&nbsp;» partage les rituels et les outils d'un management qui rend de l'énergie aux équipes.</p>
+<span class="cta">DÉCOUVRIR MA CONFÉRENCE →</span>
+<div class="url">BENJAMINCHAMINADE.COM/INTERVENTIONS</div></div></section>
+</body>
+</html>

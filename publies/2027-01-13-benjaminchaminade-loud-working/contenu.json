@@ -1,0 +1,95 @@
+{
+ "kicker_couverture": "Management régénératif",
+ "titre_l1": "Montrer son travail plus que le faire.",
+ "titre_l2": "Qui le récompense ?",
+ "slides": [
+  {
+   "type": "texte",
+   "kicker": "La tendance",
+   "paragraphes": [
+    {
+     "texte": "Après le « loud labouring » des vidéos WorkTok, voici le « loud working » : rendre chaque tâche visible, des réussites postées sur LinkedIn aux messages dans le fil d'équipe.",
+     "gras": "Le contraire du quiet quitting."
+    },
+    {
+     "texte": "Je regarde surtout le manager qui, sans le vouloir, en fait la règle du jeu."
+    }
+   ],
+   "source": "RTÉ Brainstorm, 23 mars 2026 ; Tide, Loud working, 9 novembre 2026"
+  },
+  {
+   "type": "stat",
+   "kicker": "Le temps",
+   "stat": "2,8 heures",
+   "texte": "par semaine passées par les salariés britanniques à rendre leur travail visible, soit 131 heures par an.",
+   "gras": "Plus de 17 jours de travail.",
+   "source": "Tide et Censuswide, octobre 2026 (donnée britannique, enquête d'entreprise)"
+  },
+  {
+   "type": "stat",
+   "kicker": "Le gain",
+   "stat": "77 %",
+   "texte": "de ceux qui rendent leur travail visible disent en avoir tiré au moins un bénéfice de carrière ou d'activité en un an.",
+   "gras": "22 % y gagnent une augmentation, 22 % une promotion.",
+   "source": "Tide et Censuswide, octobre 2026 (donnée britannique, enquête d'entreprise)"
+  },
+  {
+   "type": "stat",
+   "kicker": "Le prix",
+   "stat": "27 %",
+   "texte": "des salariés britanniques ont déjà envisagé de quitter un emploi à cause d'une culture du « loud working ». 10 % l'ont fait.",
+   "gras": "Le bruit des uns fait fuir les autres.",
+   "source": "Tide et Censuswide, octobre 2026 (donnée britannique, enquête d'entreprise)"
+  },
+  {
+   "type": "couleur",
+   "kicker": "Mon avis",
+   "texte": "Le loud working répond à un regard. Une équipe fait du bruit quand son manager juge au volume.",
+   "accent": "Ce que vous regardez prend toute la place."
+  },
+  {
+   "type": "stat",
+   "kicker": "En France",
+   "stat": "87 %",
+   "texte": "des salariés soutenus par leur manager sont en bonne santé mentale, contre 51 % de ceux qui ne reçoivent aucun soutien.",
+   "gras": "Le soutien pèse plus que la vitrine.",
+   "source": "Ifop pour Moka.Care, BCG et GHU Paris, Grande enquête sur la santé mentale au travail, mars 2026 (enquête de cabinet)"
+  },
+  {
+   "type": "stat",
+   "kicker": "La voix",
+   "stat": "46 %",
+   "texte": "des salariés européens peuvent influencer, toujours ou la plupart du temps, les décisions importantes pour leur travail. En France : 44 %.",
+   "gras": "Moins de voix, plus de bruit ?",
+   "source": "Eurofound, European Working Conditions Survey 2024, rapport de synthèse, 2026"
+  },
+  {
+   "type": "photo",
+   "kicker": "La vraie question",
+   "texte": "Dans votre équipe, qui fait du bon travail loin des regards ?",
+   "accent": "Cette personne mérite votre attention en premier."
+  },
+  {
+   "type": "texte",
+   "kicker": "Et chez vous ?",
+   "paragraphes": [
+    {
+     "texte": "Le management régénératif se joue dans des gestes quotidiens qui rendent l'équipe plus capable au lieu de l'épuiser.",
+     "gras": "Trois gestes pour cette semaine."
+    },
+    {
+     "texte": "Demander ce qu'un travail a changé, remercier une contribution que personne n'a vue et supprimer un point d'avancement inutile.",
+     "gras": "Chez vous, qu'est-ce qui se voit le plus : le bruit ou l'impact ?"
+    }
+   ]
+  }
+ ],
+ "fin": {
+  "kicker": "Pour vos dirigeants et managers",
+  "h2_a": "Rendre de l'énergie",
+  "h2_b": "à vos équipes.",
+  "texte": "Ma conférence « Du management extractif au management régénératif » partage les rituels et les outils d'un management qui rend de l'énergie aux équipes.",
+  "cta": "DÉCOUVRIR MA CONFÉRENCE →",
+  "url_affichee": "BENJAMINCHAMINADE.COM/INTERVENTIONS"
+ }
+}
