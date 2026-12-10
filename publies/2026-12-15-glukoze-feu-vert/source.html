@@ -1,0 +1,49 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>@font-face{font-family:Expose;font-weight:700;src:url(Expose-Bold.woff2) format('woff2')}
+@font-face{font-family:Bespoke;font-weight:400;src:url(BespokeSans-Regular.woff2) format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}
+p,h1,h2{text-wrap:pretty}
+body{background:#888}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden;padding:110px 100px 0;display:flex;flex-direction:column}
+.foot{position:absolute;left:100px;right:100px;bottom:70px;display:flex;justify-content:space-between;align-items:center;font-size:26px}
+.blob{position:absolute;border-radius:50%}
+.rows{margin-top:56px;display:flex;flex-direction:column;gap:22px}
+.row{display:flex;align-items:center;gap:34px;background:#fff;padding:32px 40px}
+.row .n{flex:0 0 78px;height:78px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:42px}
+.row .d{flex:0 0 36px;height:36px;border-radius:50%}
+.row p{font-size:42px;line-height:1.25}
+.note{margin-top:46px;font-size:38px;line-height:1.35}
+.bottom{margin-top:auto;margin-bottom:250px}
+.swipe{display:flex;align-items:center;gap:20px}
+.swipe b{display:inline-block;width:90px;height:4px;position:relative}
+.swipe b:after{content:"";position:absolute;right:-2px;top:-9px;border:11px solid transparent;border-right:0}
+.tag{display:inline-flex;align-items:center;gap:18px;font-size:30px;letter-spacing:.12em;text-transform:uppercase;padding:18px 30px;border-radius:60px;align-self:flex-start}
+.tag i{width:22px;height:22px;border-radius:50%;display:block}
+.endurl{align-self:flex-end;text-align:right}
+:root{--fam:#2f6690}body{font-family:Bespoke,sans-serif;color:#192a3d}
+.page{background:#f6f3ee}.page.dark{background:#192a3d;color:#fff}
+h1,h2,.kicker,.num,.row .n,.tag,.swipe,.dom{font-family:Expose;font-weight:700}
+h1{font-size:140px;line-height:.98;letter-spacing:-.02em}h2{font-size:92px;line-height:1.03;letter-spacing:-.015em}
+p{font-size:46px;line-height:1.32}.big{font-size:56px;line-height:1.26}
+.kicker{font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:#44c3cc;margin-bottom:46px}
+.muted{color:#5d6b7a}.dark .muted{color:rgba(255,255,255,.8)}
+.foot{color:#5d6b7a;letter-spacing:.02em}.dark .foot{color:rgba(255,255,255,.6)}.foot img{height:38px}.num{font-size:24px}
+.hl{background:linear-gradient(transparent 62%,rgba(68,195,204,.45) 62%)}.dark .hl{background:none;color:#44c3cc}
+.acc{color:#44c3cc}.row{border-radius:24px}.bar{border-left:10px solid #44c3cc;padding-left:50px}
+.swipe b{background:#44c3cc}.swipe b:after{border-left:16px solid #44c3cc}
+.photo{position:absolute;left:0;top:0;width:1080px;display:block}
+.txt{position:relative}
+h1,h2{text-wrap:balance}
+.hl{white-space:nowrap}
+.src{font-size:30px;margin-top:34px}
+.bottom{margin-bottom:200px}
+</style></head><body>
+<section data-document-role="page" class="page dark" data-label="Page 1"><div class="blob" style="width:620px;height:620px;background:#44c3cc;right:-220px;top:-200px;opacity:.95"></div><div class="blob" style="width:170px;height:170px;background:#ff5959;right:330px;top:250px"></div><div class="blob" style="width:90px;height:90px;background:#01cc9e;right:190px;top:430px"></div><div class="blob" style="width:56px;height:56px;background:#ff99bb;right:470px;top:440px"></div><div class="txt" style="margin-top:auto;margin-bottom:250px"><div class="kicker">Feu rouge</div><h1 style="font-size:106px">Votre manager le plus engagé bloque la circulation</h1><p class="muted" style="margin-top:50px;font-size:48px">Tout le monde attend son feu vert.</p></div><div class="foot"><img src="logo-glukoze-blanc.svg" alt=""><span class="swipe"><b></b></span></div></section>
+<section data-document-role="page" class="page" data-label="Page 2"><h2 style="">Un manager qui vérifie tout rassure tout le monde.</h2><div class="bottom bar"><p class="big">Puis une crise arrive, quinze décisions tombent le même jour… et l'équipe fait <span class="hl">la queue</span> devant son bureau.</p></div><div class="foot"><img src="logo-glukoze.svg" alt=""><span class="num">2/9</span></div></section>
+<section data-document-role="page" class="page" data-label="Page 3"><div class="kicker" style="color:#24808a;">Premier embouteillage</div><h2 style="">L'équipe ignore ce qu'elle peut trancher seule.</h2><p style="margin-top:56px;">Personne ne lui a dit jusqu'à quel montant, quel délai ou quel risque elle pouvait aller sans permission.</p><p style="margin-top:34px;">Alors elle demande <span class="hl">la permission.</span></p><div class="foot"><img src="logo-glukoze.svg" alt=""><span class="num">3/9</span></div></section>
+<section data-document-role="page" class="page" data-label="Page 4"><img class="photo" src="photo-g.jpg" style="height:640px" alt=""><div style="height:590px;flex:none"></div><div class="kicker" style="color:#24808a;margin-bottom:26px">Deuxième embouteillage</div><h2 style="font-size:72px;">Deux consignes disent le contraire.</h2><p style="margin-top:28px;font-size:42px;">Aucune ne dit laquelle gagne, et la question <span class="hl">monte d'un étage.</span></p><div class="foot"><img src="logo-glukoze.svg" alt=""><span class="num">4/9</span></div></section>
+<section data-document-role="page" class="page" data-label="Page 5"><img class="photo" src="photo-d.jpg" style="height:640px" alt=""><div style="height:590px;flex:none"></div><div class="kicker" style="color:#24808a;margin-bottom:26px">Troisième embouteillage</div><h2 style="font-size:72px;">Se tromper seul coûte plus cher.</h2><p style="margin-top:28px;font-size:42px;">Le collaborateur évite un reproche, le manager évite une surprise et <span class="hl">chacun est à l'abri.</span></p><div class="foot"><img src="logo-glukoze.svg" alt=""><span class="num">5/9</span></div></section>
+<section data-document-role="page" class="page dark" data-label="Page 6"><div class="kicker" style="">Et au-dessus&nbsp;?</div><h2 style="">Le manager attend lui aussi son feu vert.</h2><div class="bottom"><p class="big">28&nbsp;% des cadres déclarent ne pas régler eux-mêmes les incidents de leur travail en 2024. Ils étaient <span class="hl">18&nbsp;% en 2016.</span></p><p class="src muted">Dares, enquête Conditions de travail</p></div><div class="foot"><img src="logo-glukoze-blanc.svg" alt=""><span class="num">6/9</span></div></section>
+<section data-document-role="page" class="page" data-label="Page 7"><span class="tag" style="background:rgba(255,89,89,.13);color:#c93232"><i style="background:#ff5959"></i>La fausse bonne idée</span><h2 style="margin-top:60px;">Lui apprendre à décider tôt le matin.</h2><p style="margin-top:56px;">Choisir la bonne heure apporte un vrai confort.</p><p style="margin-top:34px;">La file d'attente garde <span class="hl">la même longueur.</span></p><div class="foot"><img src="logo-glukoze.svg" alt=""><span class="num">7/9</span></div></section>
+<section data-document-role="page" class="page" data-label="Page 8"><span class="tag" style="background:rgba(1,204,158,.14);color:#007a5f"><i style="background:#01cc9e"></i>Le bon geste</span><h2 style="margin-top:60px;">Comptez les «&nbsp;tu peux valider&nbsp;?&nbsp;»</h2><p style="margin-top:56px;">Pendant deux semaines, cherchez ce qui manquait à l'équipe pour décider seule&nbsp;: une information, une règle, une autorisation ou <span class="hl">le droit à l'erreur.</span></p><div class="foot"><img src="logo-glukoze.svg" alt=""><span class="num">8/9</span></div></section>
+<section data-document-role="page" class="page dark" data-label="Page 9"><div class="blob" style="width:520px;height:520px;background:#44c3cc;left:-200px;bottom:-160px;opacity:.95"></div><div class="blob" style="width:120px;height:120px;background:#ff5959;left:150px;bottom:470px"></div><div class="blob" style="width:64px;height:64px;background:#01cc9e;left:320px;bottom:420px"></div><div class="txt"><div class="kicker">Dès demain</div><h2>Laissez passer une décision sans votre signature.</h2></div><div class="bottom endurl txt" style="margin-bottom:250px"><p style="font-size:34px" class="muted">L'article complet</p><p class="dom" style="font-size:50px;margin-top:10px">glukoze.com</p><p style="font-size:32px;margin-top:4px" class="muted">/fatigue-decisionnelle-managers</p></div><div class="foot" style="justify-content:flex-end"><img src="logo-glukoze-blanc.svg" alt=""></div></section>
+</body></html>
