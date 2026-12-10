@@ -1,0 +1,96 @@
+{
+ "kicker_couverture": "Talents et carrières",
+ "titre_l1": "Un bon poste\ns’épuise aussi.",
+ "titre_l2": "Datez la dernière\npremière fois.",
+ "slides": [
+  {
+   "type": "texte",
+   "kicker": "Le signal",
+   "paragraphes": [
+    {
+     "texte": "Votre meilleur profil livre à l’heure, sans faute et de plus en plus vite.",
+     "gras": "Son poste n’a peut-être\nplus rien à lui apprendre."
+    },
+    {
+     "texte": "Pour un DRH, voilà le départ le plus difficile à anticiper : aucun indicateur de performance ne baisse."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "L’envie d’ailleurs",
+   "stat": "38 %",
+   "texte": "des cadres prévoient de changer d’entreprise dans les douze mois. Chez les moins de 35 ans,\nils sont 56 %.",
+   "gras": "Seuls 13 % l’envisagent\ndans les trois mois.",
+   "source": "Apec, Baromètre du 3e trimestre 2026 (septembre 2026), 2 000 cadres interrogés en juin 2026"
+  },
+  {
+   "type": "stat",
+   "kicker": "Le frein",
+   "stat": "58 %",
+   "texte": "des cadres jugent difficile de retrouver un poste équivalent.",
+   "gras": "La conjoncture retient\nvos talents à votre place.",
+   "source": "Apec, Baromètre du 3e trimestre 2026 (septembre 2026), 2 000 cadres interrogés en juin 2026"
+  },
+  {
+   "type": "stat",
+   "kicker": "Côté RH",
+   "stat": "82 %",
+   "texte": "des cadres voient les RH avant tout comme un service administratif.",
+   "gras": "54 % les consulteraient pour réfléchir à leur évolution.",
+   "source": "Apec et ANDRH, Perception des RH par les cadres et les managers (mai 2026)"
+  },
+  {
+   "type": "couleur",
+   "kicker": "Mon avis",
+   "texte": "La prime rassure.\nLe titre flatte.",
+   "accent": "L’inconnu retient."
+  },
+  {
+   "type": "photo",
+   "kicker": "La question",
+   "texte": "Quelle est la dernière\nchose que vous avez faite",
+   "accent": "pour la première fois ?"
+  },
+  {
+   "type": "photo",
+   "kicker": "Ce qui compte",
+   "texte": "Un outil, un métier ou\nun client jamais abordé.",
+   "accent": "Un dossier plus gros\nne compte pas."
+  },
+  {
+   "type": "texte",
+   "kicker": "Mes repères",
+   "paragraphes": [
+    {
+     "texte": "Depuis la dernière première fois :\n\nMoins de trois mois : tout va bien.\nDe trois à neuf mois : restez attentif.\nDe neuf à dix-huit mois : parlez du contenu du poste.\nAu-delà : la discussion arrive tard."
+    },
+    {
+     "texte": "",
+     "gras": "Des repères de terrain,\nà ajuster à votre métier."
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "kicker": "Le premier geste",
+   "paragraphes": [
+    {
+     "texte": "Posez la question en entretien, puis notez le mois et la personne qui a provoqué l’occasion.",
+     "gras": "Commencez par les trois dates\nles plus anciennes."
+    },
+    {
+     "texte": "Qui, dans votre équipe, attend encore la sienne ?"
+    }
+   ]
+  }
+ ],
+ "fin": {
+  "kicker": "L’article complet",
+  "h2_a": "Redonnez de",
+  "h2_b": "l’inconnu.",
+  "texte": "Les signaux qui précèdent la démission d’un créatif et les trois cas pour choisir :\nle retenir, le déplacer ou le laisser partir.",
+  "cta": "LIRE L’ARTICLE →",
+  "url_affichee": "BENJAMINCHAMINADE.COM/\nRETENIR-UN-PROFIL-CREATIF"
+ }
+}
