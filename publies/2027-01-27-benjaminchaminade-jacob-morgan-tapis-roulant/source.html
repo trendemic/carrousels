@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Kompot;src:url(kompotsans-webfont.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Mulish;src:url(mulish-regular-webfont.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Mulish;src:url(mulish-bold-webfont.woff2) format('woff2');font-weight:700}
+:root{--violet:#5353bc;--orange:#ff6a00;--yellow:#f7cf0b;--cyan:#55dbde;--ink:#222226;--paper:#fbf9f5;--muted:#6b6b72;--night:#16161c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;font-family:Mulish,sans-serif}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden}
+.kicker{font-family:Mulish;font-weight:700;font-size:30px;letter-spacing:9px;text-transform:uppercase}
+em{font-style:normal}
+b{font-weight:700}
+b.nl{display:block}
+.nw{white-space:nowrap}
+p{text-wrap:pretty}
+p.bal{text-wrap:balance}
+.src{position:absolute;left:96px;right:96px;bottom:150px;font-size:22px;line-height:1.4;color:var(--muted)}
+/* couverture */
+.cover{background:#000}
+.cover img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(51,51,51,.45) 0%,rgba(51,51,51,.35) 30%,rgba(51,51,51,.75) 55%,rgba(51,51,51,.97) 100%)}
+.cover .pill{position:absolute;top:64px;right:72px;background:#fff;border-radius:60px;padding:22px 34px}
+.cover .pill img{display:block;width:330px}
+.cover .logo{position:absolute;top:70px;right:80px;width:330px}
+.cover .txt{position:absolute;left:84px;right:84px;bottom:150px;color:#fff}
+.cover .kicker{color:var(--yellow);margin-bottom:34px}
+.cover h1{font-family:Kompot;font-weight:400;font-size:104px;line-height:1.02;letter-spacing:1px}
+.cover h1 span{color:var(--yellow)}
+.dots{position:absolute;bottom:70px;left:0;right:0;display:flex;justify-content:center;gap:14px}
+.dots i{width:13px;height:13px;border-radius:50%;background:rgba(255,255,255,.4)}
+.dots i.on{background:#fff}
+/* pages blanches */
+.white{background:var(--paper);color:var(--ink)}
+.white .top{position:absolute;top:96px;left:96px;right:96px;padding-bottom:34px;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:center}
+.white .top img{height:44px}
+.white .body{position:absolute;left:96px;right:96px;top:50%;transform:translateY(-50%)}
+.white p{font-size:52px;line-height:1.28;margin-bottom:46px}
+.white p.big{font-size:66px;line-height:1.2}
+.white .swipe{position:absolute;right:96px;bottom:84px;font-weight:700;font-size:26px;letter-spacing:6px}
+.white .stat{font-family:Kompot;font-size:150px;line-height:1;color:var(--violet);display:block;margin-bottom:18px}
+.white.photo{background:#000;color:#fff}
+.white.photo img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.white.photo .shade{position:absolute;inset:0;background:rgba(30,30,30,.74)}
+.white.photo .top{border-bottom-color:#fff}
+.white.photo .stat{color:var(--yellow)}
+.white.photo .src{color:rgba(255,255,255,.78)}
+/* pages photo + bandeau sombre */
+.split{background:var(--night);color:#fff}
+.split img.ph{position:absolute;top:0;left:0;width:1080px;height:760px;object-fit:cover}
+.split .band{position:absolute;top:760px;left:0;right:0;bottom:0;padding:84px 96px}
+.split .kicker{color:var(--cyan);margin-bottom:42px}
+.split p{font-size:62px;line-height:1.22}
+.split p em{color:var(--yellow);font-weight:700;display:block}
+/* pages pleines couleur */
+.solid{background:var(--violet);color:#fff}
+.solid .wrap{position:absolute;left:96px;right:96px;top:50%;transform:translateY(-50%)}
+.solid .kicker{color:var(--yellow);margin-bottom:46px}
+.solid p{font-size:72px;line-height:1.18}
+.solid p em{color:var(--yellow);font-weight:700;display:block}
+.solid p em.in{display:inline}
+.solid .logo{position:absolute;top:96px;left:96px;width:300px}
+.solid.dark{background:var(--night)}
+.solid .btn{display:inline-block;margin-top:70px;background:#fff;color:var(--ink);font-weight:700;font-size:30px;letter-spacing:6px;padding:28px 56px;border-radius:14px;box-shadow:8px 8px 0 var(--orange)}
+.center{text-align:center}
+/* page finale */
+.end{background:var(--paper);color:var(--ink)}
+.end .logo{position:absolute;top:96px;left:96px;width:360px}
+.end .wrap{position:absolute;left:96px;right:96px;top:300px}
+.end h2{font-family:Kompot;font-weight:400;font-size:108px;line-height:1.02;margin:34px 0 46px}
+.end h2 span{color:var(--violet)}
+.end p{font-size:44px;line-height:1.3;margin-bottom:60px}
+.end .cta{display:block;background:var(--ink);color:#fff;border-radius:22px;padding:40px 48px;font-weight:700;font-size:36px;letter-spacing:2px;box-shadow:10px 10px 0 var(--orange);margin-bottom:24px}
+.end .url{font-size:28px;letter-spacing:4px;font-weight:700;color:var(--muted);margin-bottom:60px}
+.end .box{border:4px solid var(--ink);border-radius:22px;padding:34px 44px;font-size:40px;line-height:1.3;box-shadow:10px 10px 0 var(--yellow)}
+</style>
+
+</head>
+<body>
+<section class="page cover">
+<img class="bg" src="photos/cover.png" alt="">
+<div class="shade"></div>
+<div class="pill"><img src="logo-benjamin-chaminade.svg" alt="Benjamin Chaminade"></div>
+<div class="txt"><div class="kicker">Management</div>
+<h1>Exigeant ou bienveillant&nbsp;?<br><span>Le piège est dans le «&nbsp;ou&nbsp;».</span></h1></div>
+<div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<section class="page white"><div class="top"><span class="kicker">La scène</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p>Lundi, votre meilleure recrue rend un dossier moyen. Elle a l’air fatiguée. <b class="nl">Vous la ménagez ou vous lui dites la vérité&nbsp;?</b></p><p>Jacob Morgan, auteur américain spécialiste de l’avenir du travail, refuse ce choix. Il défend l’«&nbsp;excellence empathique&nbsp;»&nbsp;: la compétence, le mérite et l’empathie, ensemble.</p></div><div class="src">Jacob Morgan, newsletter Future Ready Leadership, 27 avril 2026</div><div class="swipe">LA SUITE →</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">L’origine</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p>Le père de Jacob Morgan, ingénieur en aéronautique, arrive en Amérique très compétent mais sans un mot d’anglais. Il a failli être mis à l’écart. <b class="nl">Un responsable regarde au-delà de la langue.</b></p><p>Il remarque ses efforts d’adaptation, jamais mis en avant. Jacob Morgan y voit le modèle de l’excellence empathique.</p></div><div class="src">Jacob Morgan, newsletter Future Ready Leadership, 27 avril 2026</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Les deux pentes</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p>Sans regard sur la personne, la performance devient un «&nbsp;tapis roulant&nbsp;»&nbsp;: les gens produisent et se sentent interchangeables.</p><p>Sans exigence, le soutien glisse vers une «&nbsp;médiocrité choyée&nbsp;», qui fait fuir les meilleurs talents.</p></div><div class="src">Jacob Morgan, newsletter Future Ready Leadership, 27 avril 2026 (traduction libre)</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Le tapis roulant</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">24&nbsp;%</span>des salariés déclarent avoir fait un burn-out au cours des cinq dernières années. <b class="nl">Et 35&nbsp;% ne sont pas satisfaits de la reconnaissance donnée à leur travail.</b></p></div><div class="src">Ifop pour Moka.Care, le BCG et le GHU Paris, Grande enquête sur la santé mentale au travail, mars 2026, 2&nbsp;000 salariés (enquête de cabinet)</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Le regard</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">87&nbsp;%</span>des salariés soutenus par leur manager sont en bonne santé mentale. Sans aucun soutien, ils sont 51&nbsp;%. <b class="nl">Avec des marques de reconnaissance&nbsp;: 84&nbsp;% contre 56&nbsp;%.</b></p></div><div class="src">Ifop pour Moka.Care, le BCG et le GHU Paris, Grande enquête sur la santé mentale au travail, mars 2026, 2&nbsp;000 salariés (enquête de cabinet)</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">L’exigence</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">44&nbsp;%</span>des travailleurs européens disent avoir assez d’occasions d’utiliser leurs compétences et leurs connaissances au travail. <b class="nl">Les autres gardent des talents en sommeil.</b></p></div><div class="src">Eurofound, Enquête européenne sur les conditions de travail 2024&nbsp;: premiers résultats, septembre 2025 (UE à 27)</div></section>
+
+<section class="page solid"><div class="wrap"><div class="kicker">Mon avis</div><p>L’exigence sans regard épuise les gens.<br>Le regard sans exigence endort les talents. <em>Un manager régénératif tient les deux.</em></p></div></section>
+
+<section class="page split"><img class="ph" src="photos/groupe-g.png" alt=""><div class="band"><div class="kicker">Le geste</div><p>Un retour franc sur le dossier,<br>puis une question&nbsp;: <em>«&nbsp;Qu’est-ce qui vous manque pour la prochaine version&nbsp;?&nbsp;»</em></p></div></section>
+
+<section class="page split"><img class="ph" src="photos/groupe-d.png" alt=""><div class="band"><div class="kicker">La question</div><p>Cette semaine, qui dans votre équipe a entendu <em>«&nbsp;bravo&nbsp;» et<br>«&nbsp;vous pouvez mieux&nbsp;»&nbsp;?</em></p></div></section>
+
+<section class="page solid dark center"><div class="wrap"><div class="kicker">@benjaminchaminade</div>
+<p>Suivez-moi pour d’autres idées sur <em class="in">le management</em> et <em class="in">l’avenir du travail.</em></p>
+<span class="btn">LA SUITE →</span></div></section>
+
+<section class="page end"><img class="logo" src="logo-benjamin-chaminade.svg" alt="Benjamin Chaminade">
+<div class="wrap"><div class="kicker">Ma conférence</div>
+<h2>Du tapis roulant <span>au régénératif.</span></h2>
+<p>Du management extractif au management régénératif&nbsp;: les rituels et les outils d’un management qui rend de l’énergie aux équipes.</p>
+<span class="cta">DÉCOUVRIR LA CONFÉRENCE →</span>
+<div class="url">BENJAMINCHAMINADE.COM/INTERVENTIONS/<br>LEADERSHIP-REGENERATIF</div></div></section>
+</body>
+</html>

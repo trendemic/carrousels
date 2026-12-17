@@ -1,0 +1,98 @@
+{
+ "kicker_couverture": "Management",
+ "titre_l1": "Exigeant ou bienveillant ?",
+ "titre_l2": "Le piège est dans le « ou ».",
+ "slides": [
+  {
+   "type": "texte",
+   "kicker": "La scène",
+   "paragraphes": [
+    {
+     "texte": "Lundi, votre meilleure recrue rend un dossier moyen. Elle a l’air fatiguée.",
+     "gras": "Vous la ménagez ou vous lui dites la vérité ?"
+    },
+    {
+     "texte": "Jacob Morgan, auteur américain spécialiste de l’avenir du travail, refuse ce choix. Il défend l’« excellence empathique » : la compétence, le mérite et l’empathie, ensemble."
+    }
+   ],
+   "source": "Jacob Morgan, newsletter Future Ready Leadership, 27 avril 2026"
+  },
+  {
+   "type": "texte",
+   "kicker": "L’origine",
+   "paragraphes": [
+    {
+     "texte": "Le père de Jacob Morgan, ingénieur en aéronautique, arrive en Amérique très compétent mais sans un mot d’anglais. Il a failli être mis à l’écart.",
+     "gras": "Un responsable regarde au-delà de la langue."
+    },
+    {
+     "texte": "Il remarque ses efforts d’adaptation, jamais mis en avant. Jacob Morgan y voit le modèle de l’excellence empathique."
+    }
+   ],
+   "source": "Jacob Morgan, newsletter Future Ready Leadership, 27 avril 2026"
+  },
+  {
+   "type": "texte",
+   "kicker": "Les deux pentes",
+   "paragraphes": [
+    {
+     "texte": "Sans regard sur la personne, la performance devient un « tapis roulant » : les gens produisent et se sentent interchangeables."
+    },
+    {
+     "texte": "Sans exigence, le soutien glisse vers une « médiocrité choyée », qui fait fuir les meilleurs talents."
+    }
+   ],
+   "source": "Jacob Morgan, newsletter Future Ready Leadership, 27 avril 2026 (traduction libre)"
+  },
+  {
+   "type": "stat",
+   "kicker": "Le tapis roulant",
+   "stat": "24 %",
+   "texte": "des salariés déclarent avoir fait un burn-out au cours des cinq dernières années.",
+   "gras": "Et 35 % ne sont pas satisfaits de la reconnaissance donnée à leur travail.",
+   "source": "Ifop pour Moka.Care, le BCG et le GHU Paris, Grande enquête sur la santé mentale au travail, mars 2026, 2 000 salariés (enquête de cabinet)"
+  },
+  {
+   "type": "stat",
+   "kicker": "Le regard",
+   "stat": "87 %",
+   "texte": "des salariés soutenus par leur manager sont en bonne santé mentale. Sans aucun soutien, ils sont 51 %.",
+   "gras": "Avec des marques de reconnaissance : 84 % contre 56 %.",
+   "source": "Ifop pour Moka.Care, le BCG et le GHU Paris, Grande enquête sur la santé mentale au travail, mars 2026, 2 000 salariés (enquête de cabinet)"
+  },
+  {
+   "type": "stat",
+   "kicker": "L’exigence",
+   "stat": "44 %",
+   "texte": "des travailleurs européens disent avoir assez d’occasions d’utiliser leurs compétences et leurs connaissances au travail.",
+   "gras": "Les autres gardent des talents en sommeil.",
+   "source": "Eurofound, Enquête européenne sur les conditions de travail 2024 : premiers résultats, septembre 2025 (UE à 27)"
+  },
+  {
+   "type": "couleur",
+   "kicker": "Mon avis",
+   "texte": "L’exigence sans regard épuise les gens.\nLe regard sans exigence endort les talents.",
+   "accent": "Un manager régénératif tient les deux."
+  },
+  {
+   "type": "photo",
+   "kicker": "Le geste",
+   "texte": "Un retour franc sur le dossier,\npuis une question :",
+   "accent": "« Qu’est-ce qui vous manque pour la prochaine version ? »"
+  },
+  {
+   "type": "photo",
+   "kicker": "La question",
+   "texte": "Cette semaine, qui dans votre équipe a entendu",
+   "accent": "« bravo » et\n« vous pouvez mieux » ?"
+  }
+ ],
+ "fin": {
+  "kicker": "Ma conférence",
+  "h2_a": "Du tapis roulant",
+  "h2_b": "au régénératif.",
+  "texte": "Du management extractif au management régénératif : les rituels et les outils d’un management qui rend de l’énergie aux équipes.",
+  "cta": "DÉCOUVRIR LA CONFÉRENCE →",
+  "url_affichee": "BENJAMINCHAMINADE.COM/INTERVENTIONS/\nLEADERSHIP-REGENERATIF"
+ }
+}
