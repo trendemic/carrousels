@@ -1,0 +1,94 @@
+{
+ "kicker_couverture": "Talents cachés",
+ "titre_l1": "Ce que vous faites\nsans effort,",
+ "titre_l2": "d’autres y voient\nun talent.",
+ "slides": [
+  {
+   "type": "texte",
+   "kicker": "Talents cachés",
+   "paragraphes": [
+    {
+     "texte": "Entretien annuel, 17 h 40.\nVous passez la demi-heure sur\nles trois points faibles\nde votre collaborateur.",
+     "gras": "Sa vraie force tient en une ligne,\ntout à la fin."
+    },
+    {
+     "texte": "Beaucoup d’organisations forment chacun sur ses points faibles au lieu de miser sur ses points forts."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Le constat",
+   "stat": "22 %",
+   "texte": "des salariés déclarent ne pas avoir la possibilité de développer leurs compétences au travail.",
+   "gras": "17 % disent ne rien apprendre\nde nouveau.",
+   "source": "Dares, Dares Analyses n° 37 (septembre 2026), enquête Conditions de travail 2024-2025"
+  },
+  {
+   "type": "stat",
+   "kicker": "Le décalage",
+   "stat": "19 %",
+   "texte": "des travailleurs en France ont un diplôme supérieur au niveau que demande leur poste.",
+   "gras": "38 % travaillent hors de leur\ndomaine d’études.",
+   "source": "OCDE, Évaluation des compétences des adultes 2023, note pays France (décembre 2024)"
+  },
+  {
+   "type": "texte",
+   "kicker": "Le piège",
+   "paragraphes": [
+    {
+     "texte": "Une force vous semble facile. Vous supposez donc que tout le monde en est capable.",
+     "gras": "Vos collègues la repèrent\nmieux que vous."
+    },
+    {
+     "texte": "J’appelle superpouvoir la rencontre d’une appétence (ce que vous aimez faire) et d’un talent (ce qui vous vient facilement)."
+    }
+   ]
+  },
+  {
+   "type": "couleur",
+   "kicker": "Mon avis",
+   "texte": "Corriger les faiblesses de chacun produit des profils moyens partout.",
+   "accent": "Et des équipes fatiguées\nà contre-courant."
+  },
+  {
+   "type": "photo",
+   "kicker": "La question",
+   "texte": "Qu’est-ce que vous faites\nmieux que les autres,",
+   "accent": "sans le moindre effort ?"
+  },
+  {
+   "type": "photo",
+   "kicker": "Le geste",
+   "texte": "Posez-la à vos collègues,\ndans un cadre sans jugement.",
+   "accent": "Puis comparez avec\nvotre propre réponse."
+  },
+  {
+   "type": "texte",
+   "kicker": "Les signes",
+   "paragraphes": [
+    {
+     "texte": "Quatre signes d’une force au travail :\n\nVous perdez la notion du temps.\nVous en sortez avec plus d’énergie.\nOn vous la réclame spontanément.\nVous progressez vite, sans forcer."
+    },
+    {
+     "texte": "",
+     "gras": "Notez-les honnêtement\npendant quelques semaines."
+    }
+   ]
+  },
+  {
+   "type": "sombre",
+   "kicker": "À vous",
+   "texte": "Dans votre équipe, quelle force passe encore",
+   "accent": "pour un détail\nsans importance ?"
+  }
+ ],
+ "fin": {
+  "kicker": "L’article complet",
+  "h2_a": "Repérez vos",
+  "h2_b": "superpouvoirs.",
+  "texte": "Le profil créatif, les appétences et le regard des autres : les exercices de mon cours à l’ESCP.",
+  "cta": "LIRE L’ARTICLE →",
+  "url_affichee": "BENJAMINCHAMINADE.COM/\nFORCES-AU-TRAVAIL"
+ }
+}
