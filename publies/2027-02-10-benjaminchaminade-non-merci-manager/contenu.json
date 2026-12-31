@@ -1,0 +1,89 @@
+{
+ "kicker_couverture": "Management régénératif",
+ "titre_l1": "« Manager, moi ?\nNon merci. »",
+ "titre_l2": "J’ai vu\nses soirées.",
+ "slides": [
+  {
+   "type": "texte",
+   "kicker": "La scène",
+   "paragraphes": [
+    {
+     "texte": "Point du vendredi. Vous proposez\nà votre meilleure experte\nde reprendre l’équipe.\nElle sourit, poliment.",
+     "gras": "« Je préfère rester à ma place. »"
+    },
+    {
+     "texte": "Sur les réseaux, ce refus porte un nom : le « conscious unbossing ».\nJ’y lis surtout un message adressé aux managers en poste."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Le constat",
+   "stat": "34 %",
+   "texte": "des cadres non-managers veulent accéder à des responsabilités hiérarchiques, contre 42 % en 2022.",
+   "gras": "Chez les plus jeunes,\nle recul atteint 16 points.",
+   "source": "Apec, Focus Cadres et management (janvier 2026), cadres du secteur privé"
+  },
+  {
+   "type": "stat",
+   "kicker": "Le paradoxe",
+   "stat": "83 %",
+   "texte": "des cadres se disent satisfaits de leur manager.",
+   "gras": "Ils apprécient la personne.\nIls refusent sa place.",
+   "source": "Apec, Focus Cadres et management (janvier 2026), cadres du secteur privé"
+  },
+  {
+   "type": "stat",
+   "kicker": "La raison",
+   "stat": "31 %",
+   "texte": "des cadres managers travaillent\n50 heures par semaine ou plus,\ncontre 11 % des non-managers.",
+   "gras": "51 % travaillent régulièrement\nsous pression.",
+   "source": "Apec, Focus Cadres et management (janvier 2026), cadres du secteur privé"
+  },
+  {
+   "type": "couleur",
+   "kicker": "Mon avis",
+   "texte": "La relève regarde votre agenda plus que vos discours sur le management.",
+   "accent": "Et elle en tire\nses conclusions."
+  },
+  {
+   "type": "photo",
+   "kicker": "Le décor",
+   "texte": "Le poste se juge\nà la semaine du manager,",
+   "accent": "vue depuis\nle bureau d’à côté."
+  },
+  {
+   "type": "photo",
+   "kicker": "Le geste",
+   "texte": "Racontez à l’équipe\nles bons moments de ce rôle,",
+   "accent": "pas seulement\nvos mauvaises soirées."
+  },
+  {
+   "type": "texte",
+   "kicker": "Mes trois gestes",
+   "paragraphes": [
+    {
+     "texte": "Le management régénératif rend de l’énergie à l’équipe, et d’abord au manager. Il commence par son poste :\n\nune plage du soir protégée ;\nune décision rendue à l’équipe ;\net un futur manager qui vous suit une journée."
+    },
+    {
+     "texte": "",
+     "gras": "Un poste vivable redevient\nun poste désiré."
+    }
+   ]
+  },
+  {
+   "type": "sombre",
+   "kicker": "À vous",
+   "texte": "Dans votre équipe,\nqui voudrait votre poste,",
+   "accent": "après avoir vu\nvotre semaine ?"
+  }
+ ],
+ "fin": {
+  "kicker": "Pour vos managers",
+  "h2_a": "Un management qui",
+  "h2_b": "rend de l’énergie.",
+  "texte": "Ma conférence « Du management extractif au management régénératif » : les rituels et les outils d’un management qui rend de l’énergie aux équipes.",
+  "cta": "DÉCOUVRIR MES CONFÉRENCES →",
+  "url_affichee": "BENJAMINCHAMINADE.COM/INTERVENTIONS"
+ }
+}

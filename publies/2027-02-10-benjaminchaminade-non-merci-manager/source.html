@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Kompot;src:url(kompotsans-webfont.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Mulish;src:url(mulish-regular-webfont.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Mulish;src:url(mulish-bold-webfont.woff2) format('woff2');font-weight:700}
+:root{--violet:#5353bc;--orange:#ff6a00;--yellow:#f7cf0b;--cyan:#55dbde;--ink:#222226;--paper:#fbf9f5;--muted:#6b6b72;--night:#16161c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;font-family:Mulish,sans-serif}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden}
+.kicker{font-family:Mulish;font-weight:700;font-size:30px;letter-spacing:9px;text-transform:uppercase}
+em{font-style:normal}
+b{font-weight:700}
+b.nl{display:block}
+.nw{white-space:nowrap}
+p{text-wrap:pretty}
+p.bal{text-wrap:balance}
+.src{position:absolute;left:96px;right:96px;bottom:150px;font-size:22px;line-height:1.4;color:var(--muted)}
+/* couverture */
+.cover{background:#000}
+.cover img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(51,51,51,.45) 0%,rgba(51,51,51,.35) 30%,rgba(51,51,51,.75) 55%,rgba(51,51,51,.97) 100%)}
+.cover .pill{position:absolute;top:64px;right:72px;background:#fff;border-radius:60px;padding:22px 34px}
+.cover .pill img{display:block;width:330px}
+.cover .logo{position:absolute;top:70px;right:80px;width:330px}
+.cover .txt{position:absolute;left:84px;right:84px;bottom:150px;color:#fff}
+.cover .kicker{color:var(--yellow);margin-bottom:34px}
+.cover h1{font-family:Kompot;font-weight:400;font-size:104px;line-height:1.02;letter-spacing:1px}
+.cover h1 span{color:var(--yellow)}
+.dots{position:absolute;bottom:70px;left:0;right:0;display:flex;justify-content:center;gap:14px}
+.dots i{width:13px;height:13px;border-radius:50%;background:rgba(255,255,255,.4)}
+.dots i.on{background:#fff}
+/* pages blanches */
+.white{background:var(--paper);color:var(--ink)}
+.white .top{position:absolute;top:96px;left:96px;right:96px;padding-bottom:34px;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:center}
+.white .top img{height:44px}
+.white .body{position:absolute;left:96px;right:96px;top:50%;transform:translateY(-50%)}
+.white p{font-size:52px;line-height:1.28;margin-bottom:46px}
+.white p.big{font-size:66px;line-height:1.2}
+.white .swipe{position:absolute;right:96px;bottom:84px;font-weight:700;font-size:26px;letter-spacing:6px}
+.white .stat{font-family:Kompot;font-size:150px;line-height:1;color:var(--violet);display:block;margin-bottom:18px}
+.white.photo{background:#000;color:#fff}
+.white.photo img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.white.photo .shade{position:absolute;inset:0;background:rgba(30,30,30,.74)}
+.white.photo .top{border-bottom-color:#fff}
+.white.photo .stat{color:var(--yellow)}
+.white.photo .src{color:rgba(255,255,255,.78)}
+/* pages photo + bandeau sombre */
+.split{background:var(--night);color:#fff}
+.split img.ph{position:absolute;top:0;left:0;width:1080px;height:760px;object-fit:cover}
+.split .band{position:absolute;top:760px;left:0;right:0;bottom:0;padding:84px 96px}
+.split .kicker{color:var(--cyan);margin-bottom:42px}
+.split p{font-size:62px;line-height:1.22}
+.split p em{color:var(--yellow);font-weight:700;display:block}
+/* pages pleines couleur */
+.solid{background:var(--violet);color:#fff}
+.solid .wrap{position:absolute;left:96px;right:96px;top:50%;transform:translateY(-50%)}
+.solid .kicker{color:var(--yellow);margin-bottom:46px}
+.solid p{font-size:72px;line-height:1.18}
+.solid p em{color:var(--yellow);font-weight:700;display:block}
+.solid p em.in{display:inline}
+.solid .logo{position:absolute;top:96px;left:96px;width:300px}
+.solid.dark{background:var(--night)}
+.solid .btn{display:inline-block;margin-top:70px;background:#fff;color:var(--ink);font-weight:700;font-size:30px;letter-spacing:6px;padding:28px 56px;border-radius:14px;box-shadow:8px 8px 0 var(--orange)}
+.center{text-align:center}
+/* page finale */
+.end{background:var(--paper);color:var(--ink)}
+.end .logo{position:absolute;top:96px;left:96px;width:360px}
+.end .wrap{position:absolute;left:96px;right:96px;top:300px}
+.end h2{font-family:Kompot;font-weight:400;font-size:108px;line-height:1.02;margin:34px 0 46px}
+.end h2 span{color:var(--violet)}
+.end p{font-size:44px;line-height:1.3;margin-bottom:60px}
+.end .cta{display:block;background:var(--ink);color:#fff;border-radius:22px;padding:40px 48px;font-weight:700;font-size:36px;letter-spacing:2px;box-shadow:10px 10px 0 var(--orange);margin-bottom:24px}
+.end .url{font-size:28px;letter-spacing:4px;font-weight:700;color:var(--muted);margin-bottom:60px}
+.end .box{border:4px solid var(--ink);border-radius:22px;padding:34px 44px;font-size:40px;line-height:1.3;box-shadow:10px 10px 0 var(--yellow)}
+</style>
+
+</head>
+<body>
+<section class="page cover">
+<img class="bg" src="photos/cover.png" alt="">
+<div class="shade"></div>
+<div class="pill"><img src="logo-benjamin-chaminade.svg" alt="Benjamin Chaminade"></div>
+<div class="txt"><div class="kicker">Management régénératif</div>
+<h1>«&nbsp;Manager, moi&nbsp;?<br>Non merci.&nbsp;»<br><span>J’ai vu<br>ses soirées.</span></h1></div>
+<div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<section class="page white"><div class="top"><span class="kicker">La scène</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p>Point du vendredi. Vous proposez<br>à votre meilleure experte<br>de reprendre l’équipe.<br>Elle sourit, poliment. <b class="nl">«&nbsp;Je préfère rester à ma place.&nbsp;»</b></p><p>Sur les réseaux, ce refus porte un nom&nbsp;: le «&nbsp;conscious unbossing&nbsp;».<br>J’y lis surtout un message adressé aux managers en poste.</p></div><div class="swipe">LA SUITE →</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Le constat</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">34&nbsp;%</span>des cadres non-managers veulent accéder à des responsabilités hiérarchiques, contre 42&nbsp;% en 2022. <b class="nl">Chez les plus jeunes,<br>le recul atteint 16 points.</b></p></div><div class="src">Apec, Focus Cadres et management (janvier 2026), cadres du secteur privé</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Le paradoxe</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">83&nbsp;%</span>des cadres se disent satisfaits de leur manager. <b class="nl">Ils apprécient la personne.<br>Ils refusent sa place.</b></p></div><div class="src">Apec, Focus Cadres et management (janvier 2026), cadres du secteur privé</div></section>
+
+<section class="page white"><div class="top"><span class="kicker">La raison</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p><span class="stat">31&nbsp;%</span>des cadres managers travaillent<br>50 heures par semaine ou plus,<br>contre 11&nbsp;% des non-managers. <b class="nl">51&nbsp;% travaillent régulièrement<br>sous pression.</b></p></div><div class="src">Apec, Focus Cadres et management (janvier 2026), cadres du secteur privé</div></section>
+
+<section class="page solid"><div class="wrap"><div class="kicker">Mon avis</div><p>La relève regarde votre agenda plus que vos discours sur le management. <em>Et elle en tire<br>ses conclusions.</em></p></div></section>
+
+<section class="page split"><img class="ph" src="photos/groupe-g.png" alt=""><div class="band"><div class="kicker">Le décor</div><p>Le poste se juge<br>à la semaine du manager, <em>vue depuis<br>le bureau d’à côté.</em></p></div></section>
+
+<section class="page split"><img class="ph" src="photos/groupe-d.png" alt=""><div class="band"><div class="kicker">Le geste</div><p>Racontez à l’équipe<br>les bons moments de ce rôle, <em>pas seulement<br>vos mauvaises soirées.</em></p></div></section>
+
+<section class="page white"><div class="top"><span class="kicker">Mes trois gestes</span><img src="logo-benjamin-chaminade.svg" alt=""></div><div class="body"><p>Le management régénératif rend de l’énergie à l’équipe, et d’abord au manager. Il commence par son poste&nbsp;:<br><br>une plage du soir protégée&nbsp;;<br>une décision rendue à l’équipe&nbsp;;<br>et un futur manager qui vous suit une journée.</p><p><b class="nl">Un poste vivable redevient<br>un poste désiré.</b></p></div></section>
+
+<section class="page solid dark"><div class="wrap"><div class="kicker">À vous</div><p>Dans votre équipe,<br>qui voudrait votre poste, <em>après avoir vu<br>votre semaine&nbsp;?</em></p></div></section>
+
+<section class="page solid dark center"><div class="wrap"><div class="kicker">@benjaminchaminade</div>
+<p>Suivez-moi pour d’autres idées sur <em class="in">le management</em> et <em class="in">l’avenir du travail.</em></p>
+<span class="btn">LA SUITE →</span></div></section>
+
+<section class="page end"><img class="logo" src="logo-benjamin-chaminade.svg" alt="Benjamin Chaminade">
+<div class="wrap"><div class="kicker">Pour vos managers</div>
+<h2>Un management qui <span>rend de l’énergie.</span></h2>
+<p>Ma conférence «&nbsp;Du management extractif au management régénératif&nbsp;»&nbsp;: les rituels et les outils d’un management qui rend de l’énergie aux équipes.</p>
+<span class="cta">DÉCOUVRIR MES CONFÉRENCES →</span>
+<div class="url">BENJAMINCHAMINADE.COM/INTERVENTIONS</div></div></section>
+</body>
+</html>
